@@ -1,0 +1,101 @@
+{
+    "1001": {
+        "first_name": "David",
+        "last_name": "Black",
+        "state_tax": 0.05,
+        "k401_pct": 0.2,
+        "health_premium": 120.0,
+        "type": "Salaried",
+        "rate": 1400.0
+    },
+    "1002": {
+        "first_name": "Maria",
+        "last_name": "Lee",
+        "state_tax": 0.05,
+        "k401_pct": 0.15,
+        "health_premium": 120.0,
+        "type": "Salaried",
+        "rate": 1350.0
+    },
+    "1004": {
+        "first_name": "Jeremiah",
+        "last_name": "Boom",
+        "state_tax": 0.05,
+        "k401_pct": 0.12,
+        "health_premium": 80.0,
+        "type": "Hourly",
+        "rate": 24.65
+    },
+    "1005": {
+        "first_name": "Kevin",
+        "last_name": "Stein",
+        "state_tax": 0.05,
+        "k401_pct": 0.07,
+        "health_premium": 0.0,
+        "type": "Hourly",
+        "rate": 28.0
+    },
+    "1006": {
+        "first_name": "John",
+        "last_name": "Yong",
+        "state_tax": 0.05,
+        "k401_pct": 0.2,
+        "health_premium": 60.0,
+        "type": "Salaried",
+        "rate": 1300.0
+    },
+    "1007": {
+        "first_name": "Elizabeth",
+        "last_name": "Lieu",
+        "state_tax": 0.05,
+        "k401_pct": 0.2,
+        "health_premium": 80.0,
+        "type": "Salaried",
+        "rate": 1500.0
+    },
+    "1008": {
+        "first_name": "Aron",
+        "last_name": "Beeber",
+        "state_tax": 0.05,
+        "k401_pct": 0.15,
+        "health_premium": 60.0,
+        "type": "Salaried",
+        "rate": 2000.0
+    },
+    "1009": {
+        "first_name": "Ashley",
+        "last_name": "Smily",
+        "state_tax": 0.05,
+        "k401_pct": 0.0,
+        "health_premium": 0.0,
+        "type": "Hourly",
+        "rate": 26.25
+    },
+    "1010": {
+        "first_name": "Ronald",
+        "last_name": "Kate",
+        "state_tax": 0.05,
+        "k401_pct": 0.03,
+        "health_premium": 0.0,
+        "type": "Hourly",
+        "rate": 21.75
+    },
+    "1011": {
+        "first_name": "Noel",
+        "last_name": "Lang",
+        "state_tax": 0.05,
+        "k401_pct": 0.04,
+        "health_premium": 120.0,
+        "type": "Hourly",
+        "rate": 24.65
+    },
+    "1003": {
+        "first_name": "Noel",
+        "last_name": "Garcia",
+        "state_tax": 0.05,
+        "k401_pct": 0.11,
+        "health_premium": 60.0,
+        "type": "Hourly",
+        "rate": 25.0
+    }
+}

@@ -1,0 +1,450 @@
+
+[2026-05-07 00:04:04]
+=============================================
+ PAY STUB: DAVID BLACK | ID: 1001
+ GENERATED: 2026-05-07 00:04:04
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1400.00
+---------------------------------------------
+ GROSS PAY:                $ 1400.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  280.00
+   Health Insurance:      -$  120.00
+ TAXABLE INCOME:           $ 1000.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  150.00
+   State/Local Tax:       -$   50.00
+   FICA - Social Sec:     -$   86.80
+   FICA - Medicare:       -$   20.30
+---------------------------------------------
+ NET PAY:                  $  692.90
+=============================================
+
+
+[2026-05-07 00:04:04]
+=============================================
+ PAY STUB: MARIA LEE | ID: 1002
+ GENERATED: 2026-05-07 00:04:04
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1350.00
+---------------------------------------------
+ GROSS PAY:                $ 1350.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  202.50
+   Health Insurance:      -$  120.00
+ TAXABLE INCOME:           $ 1027.50
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  205.50
+   State/Local Tax:       -$   51.38
+   FICA - Social Sec:     -$   83.70
+   FICA - Medicare:       -$   19.57
+---------------------------------------------
+ NET PAY:                  $  667.35
+=============================================
+
+
+[2026-05-07 00:04:04]
+=============================================
+ PAY STUB: YULMI GARCIA | ID: 1003
+ GENERATED: 2026-05-07 00:04:04
+=============================================
+ Hours Worked: 40.0
+ Pay Rate: $25.00/hr
+---------------------------------------------
+ GROSS PAY:                $ 1000.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  100.00
+   Health Insurance:      -$    0.00
+ TAXABLE INCOME:           $  900.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  135.00
+   State/Local Tax:       -$   45.00
+   FICA - Social Sec:     -$   62.00
+   FICA - Medicare:       -$   14.50
+---------------------------------------------
+ NET PAY:                  $  643.50
+=============================================
+
+
+[2026-05-07 00:04:04]
+=============================================
+ PAY STUB: JEREMIAH BOOM | ID: 1004
+ GENERATED: 2026-05-07 00:04:04
+=============================================
+ Hours Worked: 43.5
+ Pay Rate: $24.65/hr
+---------------------------------------------
+ GROSS PAY:                $ 1115.41
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  133.85
+   Health Insurance:      -$   80.00
+ TAXABLE INCOME:           $  901.56
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  135.23
+   State/Local Tax:       -$   45.08
+   FICA - Social Sec:     -$   69.16
+   FICA - Medicare:       -$   16.17
+---------------------------------------------
+ NET PAY:                  $  635.92
+=============================================
+
+
+[2026-05-07 00:04:04]
+=============================================
+ PAY STUB: ARON LEE | ID: 1005
+ GENERATED: 2026-05-07 00:04:04
+=============================================
+ Hours Worked: 41.25
+ Pay Rate: $24.65/hr
+---------------------------------------------
+ GROSS PAY:                $ 1032.22
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  206.44
+   Health Insurance:      -$   60.00
+ TAXABLE INCOME:           $  765.77
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  114.87
+   State/Local Tax:       -$   38.29
+   FICA - Social Sec:     -$   64.00
+   FICA - Medicare:       -$   14.97
+---------------------------------------------
+ NET PAY:                  $  533.66
+=============================================
+
+
+[2026-05-07 00:04:04]
+=============================================
+ PAY STUB: JOHN YONG | ID: 1006
+ GENERATED: 2026-05-07 00:04:04
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1300.00
+---------------------------------------------
+ GROSS PAY:                $ 1300.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  260.00
+   Health Insurance:      -$   60.00
+ TAXABLE INCOME:           $  980.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  147.00
+   State/Local Tax:       -$   49.00
+   FICA - Social Sec:     -$   80.60
+   FICA - Medicare:       -$   18.85
+---------------------------------------------
+ NET PAY:                  $  684.55
+=============================================
+
+
+[2026-05-09 00:42:00]
+=============================================
+ PAY STUB: ELIZABETH LIEU | ID: 1007
+ GENERATED: 2026-05-09 00:42:00
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1500.00
+---------------------------------------------
+ GROSS PAY:                $ 1500.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  300.00
+   Health Insurance:      -$   80.00
+ TAXABLE INCOME:           $ 1120.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  224.00
+   State/Local Tax:       -$   56.00
+   FICA - Social Sec:     -$   93.00
+   FICA - Medicare:       -$   21.75
+---------------------------------------------
+ NET PAY:                  $  725.25
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: DAVID BLACK | ID: 1001
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1400.00
+---------------------------------------------
+ GROSS PAY:                $ 1400.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  280.00
+   Health Insurance:      -$  120.00
+ TAXABLE INCOME:           $ 1000.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  150.00
+   State/Local Tax:       -$   50.00
+   FICA - Social Sec:     -$   86.80
+   FICA - Medicare:       -$   20.30
+---------------------------------------------
+ NET PAY:                  $  692.90
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: MARIA LEE | ID: 1002
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1350.00
+---------------------------------------------
+ GROSS PAY:                $ 1350.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  202.50
+   Health Insurance:      -$  120.00
+ TAXABLE INCOME:           $ 1027.50
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  205.50
+   State/Local Tax:       -$   51.38
+   FICA - Social Sec:     -$   83.70
+   FICA - Medicare:       -$   19.57
+---------------------------------------------
+ NET PAY:                  $  667.35
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: NOEL GARCIA | ID: 1003
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: 40.0
+ Pay Rate: $25.00/hr
+---------------------------------------------
+ GROSS PAY:                $ 1000.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  110.00
+   Health Insurance:      -$   60.00
+ TAXABLE INCOME:           $  830.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  124.50
+   State/Local Tax:       -$   41.50
+   FICA - Social Sec:     -$   62.00
+   FICA - Medicare:       -$   14.50
+---------------------------------------------
+ NET PAY:                  $  587.50
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: JEREMIAH BOOM | ID: 1004
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: 43.5
+ Pay Rate: $24.65/hr
+---------------------------------------------
+ GROSS PAY:                $ 1115.41
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  133.85
+   Health Insurance:      -$   80.00
+ TAXABLE INCOME:           $  901.56
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  135.23
+   State/Local Tax:       -$   45.08
+   FICA - Social Sec:     -$   69.16
+   FICA - Medicare:       -$   16.17
+---------------------------------------------
+ NET PAY:                  $  635.92
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: KEVIN STEIN | ID: 1005
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: 41.25
+ Pay Rate: $28.00/hr
+---------------------------------------------
+ GROSS PAY:                $ 1172.50
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$   82.08
+   Health Insurance:      -$    0.00
+ TAXABLE INCOME:           $ 1090.42
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  218.09
+   State/Local Tax:       -$   54.52
+   FICA - Social Sec:     -$   72.69
+   FICA - Medicare:       -$   17.00
+---------------------------------------------
+ NET PAY:                  $  728.12
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: JOHN YONG | ID: 1006
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1300.00
+---------------------------------------------
+ GROSS PAY:                $ 1300.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  260.00
+   Health Insurance:      -$   60.00
+ TAXABLE INCOME:           $  980.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  147.00
+   State/Local Tax:       -$   49.00
+   FICA - Social Sec:     -$   80.60
+   FICA - Medicare:       -$   18.85
+---------------------------------------------
+ NET PAY:                  $  684.55
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: ELIZABETH LIEU | ID: 1007
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $1500.00
+---------------------------------------------
+ GROSS PAY:                $ 1500.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  300.00
+   Health Insurance:      -$   80.00
+ TAXABLE INCOME:           $ 1120.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  224.00
+   State/Local Tax:       -$   56.00
+   FICA - Social Sec:     -$   93.00
+   FICA - Medicare:       -$   21.75
+---------------------------------------------
+ NET PAY:                  $  725.25
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: ARON BEEBER | ID: 1008
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: N/A (Salaried)
+ Weekly Salary: $2000.00
+---------------------------------------------
+ GROSS PAY:                $ 2000.00
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$  300.00
+   Health Insurance:      -$   60.00
+ TAXABLE INCOME:           $ 1640.00
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  328.00
+   State/Local Tax:       -$   82.00
+   FICA - Social Sec:     -$  124.00
+   FICA - Medicare:       -$   29.00
+---------------------------------------------
+ NET PAY:                  $ 1077.00
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: ASHLEY SMILY | ID: 1009
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: 25.15
+ Pay Rate: $26.25/hr
+---------------------------------------------
+ GROSS PAY:                $  660.19
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$    0.00
+   Health Insurance:      -$    0.00
+ TAXABLE INCOME:           $  660.19
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$   99.03
+   State/Local Tax:       -$   33.01
+   FICA - Social Sec:     -$   40.93
+   FICA - Medicare:       -$    9.57
+---------------------------------------------
+ NET PAY:                  $  477.65
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: RONALD KATE | ID: 1010
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: 46.4
+ Pay Rate: $21.75/hr
+---------------------------------------------
+ GROSS PAY:                $ 1078.80
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$   32.36
+   Health Insurance:      -$    0.00
+ TAXABLE INCOME:           $ 1046.44
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  209.29
+   State/Local Tax:       -$   52.32
+   FICA - Social Sec:     -$   66.89
+   FICA - Medicare:       -$   15.64
+---------------------------------------------
+ NET PAY:                  $  702.30
+=============================================
+
+
+[2026-05-09 01:50:23]
+=============================================
+ PAY STUB: NOEL LANG | ID: 1011
+ GENERATED: 2026-05-09 01:50:23
+=============================================
+ Hours Worked: 38.2
+ Pay Rate: $24.65/hr
+---------------------------------------------
+ GROSS PAY:                $  941.63
+
+ PRE-TAX DEDUCTIONS:
+   401(k) Contribution:   -$   37.67
+   Health Insurance:      -$  120.00
+ TAXABLE INCOME:           $  783.96
+
+ TAXES WITHHELD:
+   Federal Income Tax:    -$  117.59
+   State/Local Tax:       -$   39.20
+   FICA - Social Sec:     -$   58.38
+   FICA - Medicare:       -$   13.65
+---------------------------------------------
+ NET PAY:                  $  555.14
+=============================================
+
